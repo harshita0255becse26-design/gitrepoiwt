@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 30px; background: #f9fafb; }
+    h1::before { content: "* "; color: #c8102e; }
+    h1::after { content: " *"; color: #c8102e; }
+    .notice-tag::before { content: "NEW: "; background: #c8102e; color: #fff; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+    blockquote::before { content: '"'; font-size: 28px; color: #64748b; }
+    blockquote::after { content: '"'; font-size: 28px; color: #64748b; }
+    p::first-letter { font-size: 24px; font-weight: bold; color: #1a237e; }
+    ul li:nth-child(odd) { background: #e2e8f0; }
+    ul li { padding: 8px; list-style: none; }
+    .action-btn { padding: 10px 18px; background: #c8102e; color: #fff; border: none; cursor: pointer; }
+    .action-btn:hover { background: #1a237e; }
+    input:focus { border: 2px solid #1a237e; background: #eff6ff; outline: none; }
+  </style>
+</head>
+<body>
+  <h1>Department Circulars</h1>
+  <p class="notice-tag">Practical file evaluation schedule has been published on the portal.</p>
+  <blockquote>Clean code and semantic markup are the foundation of modern web engineering.</blockquote>
+  <ul>
+    <li>Item 1: HTML5 Validation</li>
+    <li>Item 2: CSS3 Box Model</li>
+    <li>Item 3: Responsive Flexbox</li>
+  </ul>
+  <input type="text" placeholder="Click to focus...">
+  <button class="action-btn">Hover Me</button>
+</body>
+</html>
